@@ -1,0 +1,11 @@
+# Dependencias
+node_modules/
+
+# Archivos compilados de TypeScript
+src/**/*.js
+src/**/*.js.map
+dist/
+out/
+
+# Configuración local / Entorno
+.env
